@@ -12,5 +12,7 @@
 
 ### Přehled
 
+![Získaní vlajky](game_time.jpeg)
+
 *TODO: doplnit write-up pro Game Time.*
 </content>

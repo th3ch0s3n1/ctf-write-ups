@@ -12,5 +12,7 @@
 
 ### Overview
 
+![Final flag](game_time.jpeg)
+
 *TODO: add write-up content for Game Time.*
 </content>
