@@ -10,7 +10,7 @@ A collection of write-ups for CTF challenges I have participated in.
 
 ## Index
 
-### Kybersoutěž finále 2026
+### Kybersoutěž final round 2026
 
 > Czech national cybersecurity competition for students aged 9–24.
 
