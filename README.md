@@ -18,7 +18,7 @@ A collection of write-ups for CTF challenges I have participated in.
 |-----------|----------|------|
 | [Ticket Shop](kybersoutez_finale_2026/ticket_shop/README.md) | Web | XSS, SSTI, CSP Bypass |
 
-### Kybersoutěž 2. round 2026
+### Kybersoutěž 2nd round 2026
 
 > Czech national cybersecurity competition for students aged 9–24.
 
@@ -30,7 +30,7 @@ A collection of write-ups for CTF challenges I have participated in.
 | [AES CPA](kybersoutez_2_round_2026/aes_cpa/README.md) | Crypto | AES |
 | [Personal Space](kybersoutez_2_round_2026/personal_space/README.md) | Web | Flask, SSTI, Session Forgery, Path Traversal |
 
-### Kybersoutěž 2. round 2024
+### Kybersoutěž 2nd round 2024
 
 > Czech national cybersecurity competition for students aged 9–24.
 
